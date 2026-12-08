@@ -2,16 +2,18 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-05`
-- **Verified Operating Startups Tracked:** **59**
-- **Files:** [`data/2026-12-05.json`](./data/2026-12-05.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-08`
+- **Verified Operating Startups Tracked:** **63**
+- **Files:** [`data/2026-12-08.json`](./data/2026-12-08.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
 
 | Issuer Name | Website | Amount Raised | State | Industry | Form Type | SEC Filing | FormDPulse Dossier |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
+| Antares Nuclear, Inc. | — | $205,159,037 | CA | Other Energy | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1998786/000199878626000007/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/antares-nuclear-inc-0001998786-26-000007) |
 | BrightAI Corp | [bright.ai](https://bright.ai) | $85,351,242 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2031706/000203170626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/brightai-corp-0002031706-26-000001) |
+| Parnassus Labs, Inc. | — | $79,999,730 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2071743/000207174326000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/parnassus-labs-inc-0002071743-26-000002) |
 | Obsidian Sensors, Inc. | — | $41,266,720 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1737271/000173727126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/obsidian-sensors-inc-0001737271-26-000001) |
 | MemVerge, Inc. | — | $30,499,999 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168575/000216857526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/memverge-inc-0002168575-26-000001) |
 | Perpay, Inc | [perpay.com](https://perpay.com) | $21,718,676 | PA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1644247/000123191926001619/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/perpay-inc-0001231919-26-001619) |
@@ -41,11 +43,13 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Paralos Bioscience Inc. | — | $1,061,900 | CA | Biotechnology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2080259/000208025926000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/paralos-bioscience-inc-0002080259-26-000003) |
 | MR3 Health, Inc. | [mr3health.com](https://mr3health.com) | $765,000 | TX | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1649572/000164957226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/mr3-health-inc-0001649572-26-000001) |
 | Luwian AI Inc | [luwian.ai](https://luwian.ai) | $693,000 | NY | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2160625/000216062526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/luwian-ai-inc-0002160625-26-000001) |
+| Lupl, Inc. | — | $600,000 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1907028/000123191926001683/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/lupl-inc-0001231919-26-001683) |
 | Brine AI, Inc. | — | $599,999 | FL | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166996/000216699626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/brine-ai-inc-0002166996-26-000001) |
 | FibroBiologics, Inc. | — | $545,000 | TX | Pharmaceuticals | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1958777/000149315226055424/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/fibrobiologics-inc-0001493152-26-055424) |
 | Infrawatt, Inc. | — | $500,002 | WA | Other Energy | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2147521/000214752126000005/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/infrawatt-inc-0002147521-26-000005) |
 | Cutting Edge Safety, Inc. | — | $500,000 | IL | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166800/000216680026000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/cutting-edge-safety-inc-0002166800-26-000001) |
 | Newton Golf Company, Inc. | [newtongolfco.com](https://newtongolfco.com) | $500,000 | CA | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1934245/000193424526000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/newton-golf-company-inc-0001934245-26-000004) |
+| Demand AI Group Inc | — | $460,000 | CO | Other | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2090458/000209045826000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/demand-ai-group-inc-0002090458-26-000003) |
 | Talwex Inc. | — | $418,000 | I0 | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2134739/000213473926000006/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/talwex-inc-0002134739-26-000006) |
 | Blue Spruce Management, Inc. | — | $400,000 | VT | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166434/000216643426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/blue-spruce-management-inc-0002166434-26-000001) |
 | AgnitioAI Technologies, Inc. | — | $350,000 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167001/000216700126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/agnitioai-technologies-inc-0002167001-26-000001) |
@@ -75,12 +79,18 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| MediBeacon Inc. | D | 2026-12-04 | `0001601807` | [Index](https://www.sec.gov/Archives/edgar/data/1601807/000160180726000004/0001601807-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1601807/000160180726000004/primary_doc.xml) |
-| MediBeacon Inc. | D | 2026-12-04 | `0001601807` | [Index](https://www.sec.gov/Archives/edgar/data/1601807/000160180726000003/0001601807-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1601807/000160180726000003/primary_doc.xml) |
-| FibroBiologics, Inc. | D | 2026-12-04 | `0001958777` | [Index](https://www.sec.gov/Archives/edgar/data/1958777/000149315226055424/0001493152-26-055424-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1958777/000149315226055424/primary_doc.xml) |
-| Casa Group Holdings, Inc. | D | 2026-12-04 | `0001969018` | [Index](https://www.sec.gov/Archives/edgar/data/1969018/000196901826000001/0001969018-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1969018/000196901826000001/primary_doc.xml) |
-| Chowdeck Logistics Inc. | D | 2026-12-04 | `0002078384` | [Index](https://www.sec.gov/Archives/edgar/data/2078384/000123191926001678/0001231919-26-001678-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2078384/000123191926001678/primary_doc.xml) |
-| Adara Therapeutics, LLC | D | 2026-12-04 | `0002168139` | [Index](https://www.sec.gov/Archives/edgar/data/2168139/000216813926000001/0002168139-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168139/000216813926000001/primary_doc.xml) |
+| FMR LLC | D | 2026-12-07 | `0000315066` | [Index](https://www.sec.gov/Archives/edgar/data/315066/000031506626003020/0000315066-26-003020-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/315066/000031506626003020/primary_doc.xml) |
+| Parnassus Labs, Inc. | D | 2026-12-07 | `0002071743` | [Index](https://www.sec.gov/Archives/edgar/data/2071743/000207174326000002/0002071743-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2071743/000207174326000002/primary_doc.xml) |
+| BP Commercial Funding Trust III, Series SPL-III | D/A | 2026-12-07 | `0001999231` | [Index](https://www.sec.gov/Archives/edgar/data/1999231/000199923126000001/0001999231-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1999231/000199923126000001/primary_doc.xml) |
+| Antares Nuclear, Inc. | D | 2026-12-07 | `0001998786` | [Index](https://www.sec.gov/Archives/edgar/data/1998786/000199878626000007/0001998786-26-000007-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1998786/000199878626000007/primary_doc.xml) |
+| Lupl, Inc. | D | 2026-12-07 | `0001907028` | [Index](https://www.sec.gov/Archives/edgar/data/1907028/000123191926001683/0001231919-26-001683-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1907028/000123191926001683/primary_doc.xml) |
+| Demand AI Group Inc | D/A | 2026-12-07 | `0002090458` | [Index](https://www.sec.gov/Archives/edgar/data/2090458/000209045826000003/0002090458-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2090458/000209045826000003/primary_doc.xml) |
+| Birdstop, Inc. | D | 2026-12-07 | `0001980743` | [Index](https://www.sec.gov/Archives/edgar/data/1980743/000198074326000004/0001980743-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1980743/000198074326000004/primary_doc.xml) |
+| Turing I, a series of Wefunds LLC | D | 2026-12-07 | `0002166613` | [Index](https://www.sec.gov/Archives/edgar/data/2166613/000216661326000001/0002166613-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2166613/000216661326000001/primary_doc.xml) |
+| WORLD TREE USA, LLC | D | 2026-12-07 | `0001687316` | [Index](https://www.sec.gov/Archives/edgar/data/1687316/000168731626000002/0001687316-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1687316/000168731626000002/primary_doc.xml) |
+| Stridar, Inc. | D | 2026-12-07 | `0002020138` | [Index](https://www.sec.gov/Archives/edgar/data/2020138/000202013826000004/0002020138-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2020138/000202013826000004/primary_doc.xml) |
+| RL Bio I, a series of Capitalize Investments LLC | D | 2026-12-07 | `0002161430` | [Index](https://www.sec.gov/Archives/edgar/data/2161430/000216143026000001/0002161430-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2161430/000216143026000001/primary_doc.xml) |
+| Sky Holdco Corp | D/A | 2026-12-07 | `0001766379` | [Index](https://www.sec.gov/Archives/edgar/data/1766379/000095017226000263/0000950172-26-000263-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1766379/000095017226000263/primary_doc.xml) |
 
 ## Tools & API
 
