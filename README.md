@@ -2,9 +2,9 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-09`
-- **Verified Operating Startups Tracked:** **67**
-- **Files:** [`data/2026-12-09.json`](./data/2026-12-09.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-10`
+- **Verified Operating Startups Tracked:** **69**
+- **Files:** [`data/2026-12-10.json`](./data/2026-12-10.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
@@ -45,6 +45,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Kihana, Inc. | — | $1,145,000 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167266/000216726626000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/kihana-inc-0002167266-26-000002) |
 | Paralos Bioscience Inc. | — | $1,061,900 | CA | Biotechnology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2080259/000208025926000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/paralos-bioscience-inc-0002080259-26-000003) |
 | MR3 Health, Inc. | [mr3health.com](https://mr3health.com) | $765,000 | TX | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1649572/000164957226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/mr3-health-inc-0001649572-26-000001) |
+| Ionetix Corp / DE / | — | $700,000 | MI | Pharmaceuticals | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2108121/000121390026128082/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/ionetix-corp-de-0001213900-26-128082) |
 | Luwian AI Inc | [luwian.ai](https://luwian.ai) | $693,000 | NY | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2160625/000216062526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/luwian-ai-inc-0002160625-26-000001) |
 | Lupl, Inc. | — | $600,000 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1907028/000123191926001683/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/lupl-inc-0001231919-26-001683) |
 | Brine AI, Inc. | — | $599,999 | FL | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166996/000216699626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/brine-ai-inc-0002166996-26-000001) |
@@ -61,6 +62,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Bebemos Inc. | — | $250,000 | CA | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166927/000216692726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/bebemos-inc-0002166927-26-000001) |
 | Yaven, Inc. | — | $250,000 | NY | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2146457/000214645726000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/yaven-inc-0002146457-26-000002) |
 | Gallusa, Inc. | — | $185,000 | NJ | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2164078/000216407826000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/gallusa-inc-0002164078-26-000001) |
+| Observity, Inc. | — | $100,000 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/observity-inc-0002169526-26-000001) |
 | CLUBHOUSE CTV, INC. | — | $75,000 | NC | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2163764/000216376426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/clubhouse-ctv-inc-0002163764-26-000001) |
 | Isle Worlds, Inc. | — | $50,000 | MA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168602/000216860226000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/isle-worlds-inc-0002168602-26-000002) |
 | Casa Group Holdings, Inc. | — | $50,000 | ME | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1969018/000196901826000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/casa-group-holdings-inc-0001969018-26-000001) |
@@ -83,20 +85,15 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| GL-Carroll's Creek LLC | D | 2026-12-08 | `0002168593` | [Index](https://www.sec.gov/Archives/edgar/data/2168593/000216859326000001/0002168593-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168593/000216859326000001/primary_doc.xml) |
-| Monarch Quantum, Inc. | D | 2026-12-08 | `0002106994` | [Index](https://www.sec.gov/Archives/edgar/data/2106994/000210699426000004/0002106994-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2106994/000210699426000004/primary_doc.xml) |
-| Wraggemamma, LLC | D | 2026-12-08 | `0002169026` | [Index](https://www.sec.gov/Archives/edgar/data/2169026/000216902626000001/0002169026-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169026/000216902626000001/primary_doc.xml) |
-| Isle Worlds, Inc. | D | 2026-12-08 | `0002168602` | [Index](https://www.sec.gov/Archives/edgar/data/2168602/000216860226000002/0002168602-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168602/000216860226000002/primary_doc.xml) |
-| Asymmetria Investors IV, LLC - Erie (PS) | D | 2026-12-08 | `0002167355` | [Index](https://www.sec.gov/Archives/edgar/data/2167355/000216735526000001/0002167355-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167355/000216735526000001/primary_doc.xml) |
-| Asymmetria Investors IV, LLC - Erie Loan (PS) | D | 2026-12-08 | `0002167533` | [Index](https://www.sec.gov/Archives/edgar/data/2167533/000216753326000001/0002167533-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167533/000216753326000001/primary_doc.xml) |
-| Bitwise Uniswap (UNI) Fund | D/A | 2026-12-08 | `0001877267` | [Index](https://www.sec.gov/Archives/edgar/data/1877267/000187726726000001/0001877267-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1877267/000187726726000001/primary_doc.xml) |
-| Freckle.io, Inc. | D | 2026-12-08 | `0001973111` | [Index](https://www.sec.gov/Archives/edgar/data/1973111/000197311126000004/0001973111-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1973111/000197311126000004/primary_doc.xml) |
-| J.P. Morgan Real Estate Income Trust, Inc. | D/A | 2026-12-08 | `0001893262` | [Index](https://www.sec.gov/Archives/edgar/data/1893262/000189326226000015/0001893262-26-000015-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1893262/000189326226000015/primary_doc.xml) |
-| NUBIAN SQUARE INVESTMENT ADVISORS, LLC | D | 2026-12-08 | `0002169200` | [Index](https://www.sec.gov/Archives/edgar/data/2169200/000216920026000001/0002169200-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169200/000216920026000001/primary_doc.xml) |
-| RTP-Cannula-2026 | D | 2026-12-08 | `0002168126` | [Index](https://www.sec.gov/Archives/edgar/data/2168126/000216812626000001/0002168126-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168126/000216812626000001/primary_doc.xml) |
-| Cymbiotika Inc. | D | 2026-12-08 | `0002168456` | [Index](https://www.sec.gov/Archives/edgar/data/2168456/000216845626000001/0002168456-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168456/000216845626000001/primary_doc.xml) |
-| Andel Co-op, Inc. | D | 2026-12-08 | `0002078892` | [Index](https://www.sec.gov/Archives/edgar/data/2078892/000207889226000003/0002078892-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2078892/000207889226000003/primary_doc.xml) |
-| Bitwise DeFi Crypto Index Fund | D/A | 2026-12-08 | `0001848816` | [Index](https://www.sec.gov/Archives/edgar/data/1848816/000184881626000001/0001848816-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1848816/000184881626000001/primary_doc.xml) |
+| Observity, Inc. | D | 2026-12-09 | `0002169526` | [Index](https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/0002169526-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/primary_doc.xml) |
+| Ionetix Corp / DE / | D | 2026-12-09 | `0002108121` | [Index](https://www.sec.gov/Archives/edgar/data/2108121/000121390026128082/0001213900-26-128082-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2108121/000121390026128082/primary_doc.xml) |
+| Livingston Services, LLC | D | 2026-12-09 | `0002076089` | [Index](https://www.sec.gov/Archives/edgar/data/2076089/000207608926000001/0002076089-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2076089/000207608926000001/primary_doc.xml) |
+| Map Marketing & Consulting | D/A | 2026-12-09 | `0002168967` | [Index](https://www.sec.gov/Archives/edgar/data/2168967/000216896726000002/0002168967-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168967/000216896726000002/primary_doc.xml) |
+| jermond davis life estate & trust | D | 2026-12-09 | `0002147192` | [Index](https://www.sec.gov/Archives/edgar/data/2147192/000214719226000011/0002147192-26-000011-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2147192/000214719226000011/primary_doc.xml) |
+| Phlow Corp. | D | 2026-12-09 | `0001832917` | [Index](https://www.sec.gov/Archives/edgar/data/1832917/000183291726000003/0001832917-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1832917/000183291726000003/primary_doc.xml) |
+| Dream Lab AI, Inc. | D | 2026-12-09 | `0002167449` | [Index](https://www.sec.gov/Archives/edgar/data/2167449/000216744926000001/0002167449-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167449/000216744926000001/primary_doc.xml) |
+| Epos Partnership, L.P. | D/A | 2026-12-09 | `0002100112` | [Index](https://www.sec.gov/Archives/edgar/data/2100112/000206235726000626/0002062357-26-000626-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2100112/000206235726000626/primary_doc.xml) |
+| Biomimetics Innovations Ltd | D/A | 2026-12-09 | `0002080802` | [Index](https://www.sec.gov/Archives/edgar/data/2080802/000208080226000001/0002080802-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2080802/000208080226000001/primary_doc.xml) |
 
 ## Tools & API
 
