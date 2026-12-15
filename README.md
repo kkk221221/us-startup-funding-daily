@@ -2,9 +2,9 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-12`
-- **Verified Operating Startups Tracked:** **76**
-- **Files:** [`data/2026-12-12.json`](./data/2026-12-12.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-15`
+- **Verified Operating Startups Tracked:** **80**
+- **Files:** [`data/2026-12-15.json`](./data/2026-12-15.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
@@ -38,6 +38,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Freckle.io, Inc. | — | $2,473,400 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1973111/000197311126000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/freckle-io-inc-0001973111-26-000004) |
 | Pansynapse Labs, Inc. | — | $2,450,000 | MT | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2150869/000215086926000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/pansynapse-labs-inc-0002150869-26-000001) |
 | Lineage Cell Therapeutics, Inc. | — | $2,140,260 | CA | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/lineage-cell-therapeutics-inc-0001193125-26-480345) |
+| Bolton Septic Parent, Inc. | — | $2,000,000 | MI | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/bolton-septic-parent-inc-0002170027-26-000001) |
 | TYDAL TECHNOLOGIES, INC. | [tydaltechnologies.com](https://tydaltechnologies.com) | $1,999,999 | MA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2164404/000216440426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/tydal-technologies-inc-0002164404-26-000001) |
 | OncoPatch, Inc. | — | $1,575,000 | CO | Other | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2098296/000209829626000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/oncopatch-inc-0002098296-26-000003) |
 | Continuum Holdings, Inc. | — | $1,545,000 | CA | Other Banking and Financial Services | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2093639/000209363926000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/continuum-holdings-inc-0002093639-26-000001) |
@@ -47,6 +48,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | MTNTough Inc. | [mtntough.com](https://mtntough.com) | $1,238,157 | MT | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1928649/000192864926000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/mtntough-inc-0001928649-26-000003) |
 | Kihana, Inc. | — | $1,145,000 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167266/000216726626000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/kihana-inc-0002167266-26-000002) |
 | Paralos Bioscience Inc. | — | $1,061,900 | CA | Biotechnology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2080259/000208025926000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/paralos-bioscience-inc-0002080259-26-000003) |
+| General Oncology, Inc. | — | $1,000,000 | MA | Pharmaceuticals | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1658021/000165802126000008/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/general-oncology-inc-0001658021-26-000008) |
 | MR3 Health, Inc. | [mr3health.com](https://mr3health.com) | $765,000 | TX | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1649572/000164957226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/mr3-health-inc-0001649572-26-000001) |
 | Ionetix Corp / DE / | — | $700,000 | MI | Pharmaceuticals | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2108121/000121390026128082/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/ionetix-corp-de-0001213900-26-128082) |
 | Luwian AI Inc | [luwian.ai](https://luwian.ai) | $693,000 | NY | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2160625/000216062526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/luwian-ai-inc-0002160625-26-000001) |
@@ -79,7 +81,9 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | SABER Chemical, Inc. | [saberchemical.com](https://saberchemical.com) | $25,000 | IA | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166051/000216605126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/saber-chemical-inc-0002166051-26-000001) |
 | Spartford, Inc. | — | $17,111 | GA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167608/000216760826000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/spartford-inc-0002167608-26-000001) |
 | Zamorak Inc. | [zamorak.com](https://zamorak.com) | $15,000 | PA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165684/000213471826000120/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/zamorak-inc-0002134718-26-000120) |
+| AI/ML Innovations Inc. | — | $3,503 | A1 | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/ai-ml-innovations-inc-0001062993-26-006542) |
 | SAFE. RIGHT. FAST. Tech, Inc. | — | $1,000 | PA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166428/000216642826000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/safe-right-fast-tech-inc-0002166428-26-000002) |
+| Kesmalea Therapeutics, Inc. | — | $0 | X0 | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167007/000216700726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/kesmalea-therapeutics-inc-0002167007-26-000001) |
 | Demora Foundation | — | $0 | NJ | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169960/000168316826009460/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/demora-foundation-0001683168-26-009460) |
 | State of Stick, Co. Inc. | — | $0 | MI | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165443/000216544326000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/state-of-stick-co-inc-0002165443-26-000001) |
 | Exp Energy II Limited Partnership | — | $0 | GA | Oil and Gas | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167508/000216750826000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/exp-energy-ii-limited-partnership-0002167508-26-000001) |
@@ -92,17 +96,15 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| Arena Analytics Inc. | D | 2026-12-11 | `0001628802` | [Index](https://www.sec.gov/Archives/edgar/data/1628802/000162880226000004/0001628802-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1628802/000162880226000004/primary_doc.xml) |
-| Vertical Data Inc. | D | 2026-12-11 | `0002033264` | [Index](https://www.sec.gov/Archives/edgar/data/2033264/000149315226056470/0001493152-26-056470-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2033264/000149315226056470/primary_doc.xml) |
-| Demora Foundation | D | 2026-12-11 | `0002169960` | [Index](https://www.sec.gov/Archives/edgar/data/2169960/000168316826009460/0001683168-26-009460-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169960/000168316826009460/primary_doc.xml) |
-| BLINKTV INC | D/A | 2026-12-11 | `0002167745` | [Index](https://www.sec.gov/Archives/edgar/data/2167745/000216774526000002/0002167745-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167745/000216774526000002/primary_doc.xml) |
-| Convrsy, Inc. | D | 2026-12-11 | `0002169731` | [Index](https://www.sec.gov/Archives/edgar/data/2169731/000216973126000001/0002169731-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169731/000216973126000001/primary_doc.xml) |
-| Talamore Mining Corp. | D | 2026-12-11 | `0002001201` | [Index](https://www.sec.gov/Archives/edgar/data/2001201/000200120126000003/0002001201-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2001201/000200120126000003/primary_doc.xml) |
-| Epic Ski Lakes, LLC | D | 2026-12-11 | `0002169959` | [Index](https://www.sec.gov/Archives/edgar/data/2169959/000216995926000001/0002169959-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169959/000216995926000001/primary_doc.xml) |
-| StarkFund LP | D/A | 2026-12-11 | `0002085676` | [Index](https://www.sec.gov/Archives/edgar/data/2085676/000208567626000001/0002085676-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2085676/000208567626000001/primary_doc.xml) |
-| MediView XR, Inc. | D | 2026-12-11 | `0001983420` | [Index](https://www.sec.gov/Archives/edgar/data/1983420/000198342026000004/0001983420-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1983420/000198342026000004/primary_doc.xml) |
-| HB Queso, LP | D | 2026-12-11 | `0002169792` | [Index](https://www.sec.gov/Archives/edgar/data/2169792/000216979226000001/0002169792-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169792/000216979226000001/primary_doc.xml) |
-| NP Grandshire Estates Investors LLC | D | 2026-12-11 | `0002169969` | [Index](https://www.sec.gov/Archives/edgar/data/2169969/000216996926000001/0002169969-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169969/000216996926000001/primary_doc.xml) |
+| Benzaiten Macro VCC | D | 2026-12-15 | `0002167662` | [Index](https://www.sec.gov/Archives/edgar/data/2167662/000216766226000008/0002167662-26-000008-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167662/000216766226000008/primary_doc.xml) |
+| Park York 83 Holdings LLC | D | 2026-12-15 | `0002168096` | [Index](https://www.sec.gov/Archives/edgar/data/2168096/000216809626000001/0002168096-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168096/000216809626000001/primary_doc.xml) |
+| AI/ML Innovations Inc. | D | 2026-12-15 | `0001311146` | [Index](https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/0001062993-26-006542-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/primary_doc.xml) |
+| Hockey Parent Holdings, L.P. | D | 2026-12-15 | `0001775042` | [Index](https://www.sec.gov/Archives/edgar/data/1775042/000177504226000012/0001775042-26-000012-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1775042/000177504226000012/primary_doc.xml) |
+| LXXX US Investor, LP | D/A | 2026-12-15 | `0002157101` | [Index](https://www.sec.gov/Archives/edgar/data/2157101/000215710126000004/0002157101-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2157101/000215710126000004/primary_doc.xml) |
+| General Oncology, Inc. | D | 2026-12-15 | `0001658021` | [Index](https://www.sec.gov/Archives/edgar/data/1658021/000165802126000008/0001658021-26-000008-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1658021/000165802126000008/primary_doc.xml) |
+| Bolton Septic Parent, Inc. | D | 2026-12-15 | `0002170027` | [Index](https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/0002170027-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/primary_doc.xml) |
+| Kesmalea Therapeutics, Inc. | D | 2026-12-15 | `0002167007` | [Index](https://www.sec.gov/Archives/edgar/data/2167007/000216700726000001/0002167007-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167007/000216700726000001/primary_doc.xml) |
+| Series 38 - ISS TRANSCENDED HOLDINGS LLC | D/A | 2026-12-15 | `0002096185` | [Index](https://www.sec.gov/Archives/edgar/data/2096185/000209618526000002/0002096185-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2096185/000209618526000002/primary_doc.xml) |
 
 ## Tools & API
 
