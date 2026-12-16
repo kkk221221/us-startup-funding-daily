@@ -2,9 +2,9 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-15`
-- **Verified Operating Startups Tracked:** **80**
-- **Files:** [`data/2026-12-15.json`](./data/2026-12-15.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-16`
+- **Verified Operating Startups Tracked:** **83**
+- **Files:** [`data/2026-12-16.json`](./data/2026-12-16.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
@@ -17,16 +17,19 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Monarch Quantum, Inc. | — | $60,000,000 | CA | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2106994/000210699426000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/monarch-quantum-inc-0002106994-26-000004) |
 | Obsidian Sensors, Inc. | — | $41,266,720 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1737271/000173727126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/obsidian-sensors-inc-0001737271-26-000001) |
 | MemVerge, Inc. | — | $30,499,999 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168575/000216857526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/memverge-inc-0002168575-26-000001) |
+| Beacon Photonics Inc. | — | $22,368,565 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/beacon-photonics-inc-0002164417-26-000001) |
 | Perpay, Inc | [perpay.com](https://perpay.com) | $21,718,676 | PA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1644247/000123191926001619/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/perpay-inc-0001231919-26-001619) |
 | Chowdeck Logistics Inc. | — | $20,089,969 | Q5 | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2078384/000123191926001678/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/chowdeck-logistics-inc-0001231919-26-001678) |
 | Dandelion Health Inc. | [dandelionhealth.ai](https://dandelionhealth.ai) | $18,402,073 | NY | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2015969/000201596926000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/dandelion-health-inc-0002015969-26-000004) |
 | Engineered Arts Holding Company, Inc. | [engineeredarts.com](https://engineeredarts.com) | $14,500,000 | X0 | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165632/000216563226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/engineered-arts-holding-company-inc-0002165632-26-000001) |
 | ANRA Technologies, Inc. | — | $13,724,516 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1878800/000187880026000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/anra-technologies-inc-0001878800-26-000004) |
 | MediBeacon Inc. | — | $13,347,683 | MO | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1601807/000160180726000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/medibeacon-inc-0001601807-26-000003) |
+| Circadian Health, Inc. | — | $10,937,927 | FL | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/circadian-health-inc-0002123603-26-000004) |
 | Interlune Corp | — | $8,860,500 | WA | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1942463/000194246326000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/interlune-corp-0001942463-26-000003) |
 | Great Many, Inc. | — | $7,799,984 | NY | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2161214/000216121426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/great-many-inc-0002161214-26-000001) |
 | MAPLE PRIVACY LABS, INC. | — | $5,368,887 | TX | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2163334/000216333426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/maple-privacy-labs-inc-0002163334-26-000001) |
 | next robot inc | [nextrobot.com](https://nextrobot.com) | $5,109,178 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2069196/000206919626000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/next-robot-inc-0002069196-26-000002) |
+| Soar Health Inc. | — | $5,000,000 | CO | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1839365/000183936526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/soar-health-inc-0001839365-26-000001) |
 | ARKS Bespoke Holdings LLC | — | $4,800,000 | NY | Business Services | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2163147/000216314726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/arks-bespoke-holdings-llc-0002163147-26-000001) |
 | Manifest Financial, Inc. | [manifestfinancial.com](https://manifestfinancial.com) | $4,500,000 | TX | Other Banking and Financial Services | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165942/000216594226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/manifest-financial-inc-0002165942-26-000001) |
 | Wraggemamma, LLC | — | $4,400,000 | NJ | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169026/000216902626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/wraggemamma-llc-0002169026-26-000001) |
@@ -96,15 +99,13 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| Benzaiten Macro VCC | D | 2026-12-15 | `0002167662` | [Index](https://www.sec.gov/Archives/edgar/data/2167662/000216766226000008/0002167662-26-000008-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167662/000216766226000008/primary_doc.xml) |
-| Park York 83 Holdings LLC | D | 2026-12-15 | `0002168096` | [Index](https://www.sec.gov/Archives/edgar/data/2168096/000216809626000001/0002168096-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2168096/000216809626000001/primary_doc.xml) |
-| AI/ML Innovations Inc. | D | 2026-12-15 | `0001311146` | [Index](https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/0001062993-26-006542-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/primary_doc.xml) |
-| Hockey Parent Holdings, L.P. | D | 2026-12-15 | `0001775042` | [Index](https://www.sec.gov/Archives/edgar/data/1775042/000177504226000012/0001775042-26-000012-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1775042/000177504226000012/primary_doc.xml) |
-| LXXX US Investor, LP | D/A | 2026-12-15 | `0002157101` | [Index](https://www.sec.gov/Archives/edgar/data/2157101/000215710126000004/0002157101-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2157101/000215710126000004/primary_doc.xml) |
-| General Oncology, Inc. | D | 2026-12-15 | `0001658021` | [Index](https://www.sec.gov/Archives/edgar/data/1658021/000165802126000008/0001658021-26-000008-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1658021/000165802126000008/primary_doc.xml) |
-| Bolton Septic Parent, Inc. | D | 2026-12-15 | `0002170027` | [Index](https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/0002170027-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/primary_doc.xml) |
-| Kesmalea Therapeutics, Inc. | D | 2026-12-15 | `0002167007` | [Index](https://www.sec.gov/Archives/edgar/data/2167007/000216700726000001/0002167007-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167007/000216700726000001/primary_doc.xml) |
-| Series 38 - ISS TRANSCENDED HOLDINGS LLC | D/A | 2026-12-15 | `0002096185` | [Index](https://www.sec.gov/Archives/edgar/data/2096185/000209618526000002/0002096185-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2096185/000209618526000002/primary_doc.xml) |
+| Circadian Health, Inc. | D/A | 2026-12-15 | `0002123603` | [Index](https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/0002123603-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/primary_doc.xml) |
+| Aunt Flow Corp. | D | 2026-12-15 | `0001747282` | [Index](https://www.sec.gov/Archives/edgar/data/1747282/000174728226000004/0001747282-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1747282/000174728226000004/primary_doc.xml) |
+| VeraWest PreDev I LLC | D | 2026-12-15 | `0002170443` | [Index](https://www.sec.gov/Archives/edgar/data/2170443/000217044326000001/0002170443-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170443/000217044326000001/primary_doc.xml) |
+| Beacon Photonics Inc. | D | 2026-12-15 | `0002164417` | [Index](https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/0002164417-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/primary_doc.xml) |
+| Kismet Truck Supply LLC | D | 2026-12-15 | `0002169874` | [Index](https://www.sec.gov/Archives/edgar/data/2169874/000216987426000001/0002169874-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169874/000216987426000001/primary_doc.xml) |
+| Soar Health Inc. | D | 2026-12-15 | `0001839365` | [Index](https://www.sec.gov/Archives/edgar/data/1839365/000183936526000001/0001839365-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1839365/000183936526000001/primary_doc.xml) |
+| Public Policy Holding Company, Inc. | D | 2026-12-15 | `0001903508` | [Index](https://www.sec.gov/Archives/edgar/data/1903508/000190350826000008/0001903508-26-000008-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1903508/000190350826000008/primary_doc.xml) |
 
 ## Tools & API
 
