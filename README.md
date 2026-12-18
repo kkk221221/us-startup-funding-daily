@@ -2,9 +2,9 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-17`
-- **Verified Operating Startups Tracked:** **87**
-- **Files:** [`data/2026-12-17.json`](./data/2026-12-17.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-18`
+- **Verified Operating Startups Tracked:** **92**
+- **Files:** [`data/2026-12-18.json`](./data/2026-12-18.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
@@ -32,6 +32,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | MAPLE PRIVACY LABS, INC. | — | $5,368,887 | TX | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2163334/000216333426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/maple-privacy-labs-inc-0002163334-26-000001) |
 | next robot inc | [nextrobot.com](https://nextrobot.com) | $5,109,178 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2069196/000206919626000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/next-robot-inc-0002069196-26-000002) |
 | Soar Health Inc. | — | $5,000,000 | CO | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1839365/000183936526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/soar-health-inc-0001839365-26-000001) |
+| DealerCopilot.ai, Inc. | — | $4,999,279 | SC | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/dealercopilot-ai-inc-0002170244-26-000001) |
 | ARKS Bespoke Holdings LLC | — | $4,800,000 | NY | Business Services | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2163147/000216314726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/arks-bespoke-holdings-llc-0002163147-26-000001) |
 | Manifest Financial, Inc. | [manifestfinancial.com](https://manifestfinancial.com) | $4,500,000 | TX | Other Banking and Financial Services | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165942/000216594226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/manifest-financial-inc-0002165942-26-000001) |
 | Wraggemamma, LLC | — | $4,400,000 | NJ | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169026/000216902626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/wraggemamma-llc-0002169026-26-000001) |
@@ -53,6 +54,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | MTNTough Inc. | [mtntough.com](https://mtntough.com) | $1,238,157 | MT | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1928649/000192864926000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/mtntough-inc-0001928649-26-000003) |
 | Kihana, Inc. | — | $1,145,000 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167266/000216726626000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/kihana-inc-0002167266-26-000002) |
 | Paralos Bioscience Inc. | — | $1,061,900 | CA | Biotechnology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2080259/000208025926000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/paralos-bioscience-inc-0002080259-26-000003) |
+| Ignite X Chemicals, Inc. | — | $1,025,000 | ND | Oil and Gas | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2170125/000143774926040183/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/ignite-x-chemicals-inc-0001437749-26-040183) |
 | General Oncology, Inc. | — | $1,000,000 | MA | Pharmaceuticals | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1658021/000165802126000008/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/general-oncology-inc-0001658021-26-000008) |
 | MR3 Health, Inc. | [mr3health.com](https://mr3health.com) | $765,000 | TX | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1649572/000164957226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/mr3-health-inc-0001649572-26-000001) |
 | Ionetix Corp / DE / | — | $700,000 | MI | Pharmaceuticals | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2108121/000121390026128082/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/ionetix-corp-de-0001213900-26-128082) |
@@ -64,6 +66,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Diamond Kinetics, Inc. | — | $500,000 | PA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1613961/000161396126000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/diamond-kinetics-inc-0001613961-26-000002) |
 | Cutting Edge Safety, Inc. | — | $500,000 | IL | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166800/000216680026000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/cutting-edge-safety-inc-0002166800-26-000001) |
 | Newton Golf Company, Inc. | [newtongolfco.com](https://newtongolfco.com) | $500,000 | CA | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1934245/000193424526000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/newton-golf-company-inc-0001934245-26-000004) |
+| TreadStone Technologies, Inc. | — | $481,107 | NJ | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2092565/000209256526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/treadstone-technologies-inc-0002092565-26-000001) |
 | Demand AI Group Inc | — | $460,000 | CO | Other | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2090458/000209045826000003/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/demand-ai-group-inc-0002090458-26-000003) |
 | Talwex Inc. | — | $418,000 | I0 | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2134739/000213473926000006/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/talwex-inc-0002134739-26-000006) |
 | Novineer, Inc. | — | $400,600 | FL | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1962568/000196256826000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/novineer-inc-0001962568-26-000002) |
@@ -83,6 +86,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Casa Group Holdings, Inc. | — | $50,000 | ME | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1969018/000196901826000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/casa-group-holdings-inc-0001969018-26-000001) |
 | UMEP Corp. | — | $50,000 | MN | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2094628/000209462826000005/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/umep-corp-0002094628-26-000005) |
 | Mise Inc. | — | $50,000 | FL | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165456/000213471826000122/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/mise-inc-0002134718-26-000122) |
+| GenFlat Holdings, Inc. | — | $49,998 | UT | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1796949/000168316826009623/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/genflat-holdings-inc-0001683168-26-009623) |
 | Public Impact Partners, LLC | — | $25,000 | CA | Business Services | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167390/000216739026000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/public-impact-partners-llc-0002167390-26-000002) |
 | Lymphatix, Inc. | — | $25,000 | WA | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167344/000216734426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/lymphatix-inc-0002167344-26-000001) |
 | SABER Chemical, Inc. | [saberchemical.com](https://saberchemical.com) | $25,000 | IA | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166051/000216605126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/saber-chemical-inc-0002166051-26-000001) |
@@ -90,6 +94,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Zamorak Inc. | [zamorak.com](https://zamorak.com) | $15,000 | PA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165684/000213471826000120/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/zamorak-inc-0002134718-26-000120) |
 | AI/ML Innovations Inc. | — | $3,503 | A1 | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1311146/000106299326006542/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/ai-ml-innovations-inc-0001062993-26-006542) |
 | SAFE. RIGHT. FAST. Tech, Inc. | — | $1,000 | PA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166428/000216642826000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/safe-right-fast-tech-inc-0002166428-26-000002) |
+| RECOVER WATER REVENUE, INC. | — | $0 | TX | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2170307/000217030726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/recover-water-revenue-inc-0002170307-26-000001) |
 | Kesmalea Therapeutics, Inc. | — | $0 | X0 | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167007/000216700726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/kesmalea-therapeutics-inc-0002167007-26-000001) |
 | Demora Foundation | — | $0 | NJ | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169960/000168316826009460/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/demora-foundation-0001683168-26-009460) |
 | State of Stick, Co. Inc. | — | $0 | MI | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2165443/000216544326000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/state-of-stick-co-inc-0002165443-26-000001) |
@@ -103,8 +108,15 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| Super Innovation Company, LLC | D | 2026-12-16 | `0002169829` | [Index](https://www.sec.gov/Archives/edgar/data/2169829/000110465926137926/0001104659-26-137926-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169829/000110465926137926/primary_doc.xml) |
-| Novineer, Inc. | D | 2026-12-16 | `0001962568` | [Index](https://www.sec.gov/Archives/edgar/data/1962568/000196256826000002/0001962568-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1962568/000196256826000002/primary_doc.xml) |
+| BXREX Crossroads DST | D | 2026-12-17 | `0002170537` | [Index](https://www.sec.gov/Archives/edgar/data/2170537/000217053726000001/0002170537-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170537/000217053726000001/primary_doc.xml) |
+| GenFlat Holdings, Inc. | D | 2026-12-17 | `0001796949` | [Index](https://www.sec.gov/Archives/edgar/data/1796949/000168316826009623/0001683168-26-009623-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1796949/000168316826009623/primary_doc.xml) |
+| RECOVER WATER REVENUE, INC. | D | 2026-12-17 | `0002170307` | [Index](https://www.sec.gov/Archives/edgar/data/2170307/000217030726000001/0002170307-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170307/000217030726000001/primary_doc.xml) |
+| DPEG Midtown Plazas, LP | D | 2026-12-17 | `0002169837` | [Index](https://www.sec.gov/Archives/edgar/data/2169837/000216983726000001/0002169837-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169837/000216983726000001/primary_doc.xml) |
+| DealerCopilot.ai, Inc. | D | 2026-12-17 | `0002170244` | [Index](https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/0002170244-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/primary_doc.xml) |
+| Ignite X Chemicals, Inc. | D | 2026-12-17 | `0002170125` | [Index](https://www.sec.gov/Archives/edgar/data/2170125/000143774926040183/0001437749-26-040183-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170125/000143774926040183/primary_doc.xml) |
+| Merchants Capital Tax Credit Equity Fund 32, L.P. | D | 2026-12-17 | `0002169458` | [Index](https://www.sec.gov/Archives/edgar/data/2169458/000216945826000001/0002169458-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169458/000216945826000001/primary_doc.xml) |
+| TreadStone Technologies, Inc. | D | 2026-12-17 | `0002092565` | [Index](https://www.sec.gov/Archives/edgar/data/2092565/000209256526000001/0002092565-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2092565/000209256526000001/primary_doc.xml) |
+| LHB INC | D | 2026-12-17 | `0001315168` | [Index](https://www.sec.gov/Archives/edgar/data/1315168/000131516826000003/0001315168-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1315168/000131516826000003/primary_doc.xml) |
 
 ## Tools & API
 
