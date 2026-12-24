@@ -2,9 +2,9 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-23`
-- **Verified Operating Startups Tracked:** **106**
-- **Files:** [`data/2026-12-23.json`](./data/2026-12-23.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-24`
+- **Verified Operating Startups Tracked:** **110**
+- **Files:** [`data/2026-12-24.json`](./data/2026-12-24.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
@@ -16,6 +16,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Parnassus Labs, Inc. | — | $79,999,730 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2071743/000207174326000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/parnassus-labs-inc-0002071743-26-000002) |
 | Tutor Intelligence, Inc. | — | $78,999,949 | MA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/tutor-intelligence-inc-0001893758-26-000002) |
 | Monarch Quantum, Inc. | — | $60,000,000 | CA | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2106994/000210699426000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/monarch-quantum-inc-0002106994-26-000004) |
+| Cohen & Steers Income Opportunities REIT, Inc. | — | $50,719,355 | NY | REITS and Finance | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1939433/000193943326000203/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/cohen-steers-income-opportunities-reit-inc-0001939433-26-000203) |
 | Obsidian Sensors, Inc. | — | $41,266,720 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1737271/000173727126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/obsidian-sensors-inc-0001737271-26-000001) |
 | Phantom Space Corp | — | $32,405,992 | AZ | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1824296/000182429626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/phantom-space-corp-0001824296-26-000001) |
 | MemVerge, Inc. | — | $30,499,999 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168575/000216857526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/memverge-inc-0002168575-26-000001) |
@@ -77,15 +78,18 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Novineer, Inc. | — | $400,600 | FL | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1962568/000196256826000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/novineer-inc-0001962568-26-000002) |
 | Blue Spruce Management, Inc. | — | $400,000 | VT | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166434/000216643426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/blue-spruce-management-inc-0002166434-26-000001) |
 | AgnitioAI Technologies, Inc. | — | $350,000 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167001/000216700126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/agnitioai-technologies-inc-0002167001-26-000001) |
+| Go Vitalize Inc. | — | $300,000 | NY | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/go-vitalize-inc-0002171993-26-000001) |
 | Intersect Agriculture, Inc. | — | $274,262 | OH | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1969553/000196955326000006/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/intersect-agriculture-inc-0001969553-26-000006) |
 | BestPractice Holdings, Inc. | — | $250,000 | AL | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2079193/000207919326000005/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/bestpractice-holdings-inc-0002079193-26-000005) |
 | Renoverse AI, Corp | — | $250,000 | SC | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168283/000216828326000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/renoverse-ai-corp-0002168283-26-000001) |
 | GrittGene Therapeutics Inc. | — | $250,000 | CA | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167176/000216717626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/grittgene-therapeutics-inc-0002167176-26-000001) |
 | Bebemos Inc. | — | $250,000 | CA | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2166927/000216692726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/bebemos-inc-0002166927-26-000001) |
 | Yaven, Inc. | — | $250,000 | NY | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2146457/000214645726000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/yaven-inc-0002146457-26-000002) |
+| Tribexa Inc. | — | $200,000 | DE | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1932687/000193268726000007/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/tribexa-inc-0001932687-26-000007) |
 | COMPLEXE, INC. | — | $200,000 | NY | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2171276/000217127626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/complexe-inc-0002171276-26-000001) |
 | Averion Analytics Inc. | — | $200,000 | IL | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2171245/000217124526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/averion-analytics-inc-0002171245-26-000001) |
 | Gallusa, Inc. | — | $185,000 | NJ | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2164078/000216407826000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/gallusa-inc-0002164078-26-000001) |
+| Henosis Technologies LLC | — | $175,000 | TX | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/henosis-technologies-llc-0002172039-26-000001) |
 | BIOLARGO, INC. | — | $150,000 | CA | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/880242/000143774926040048/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/biolargo-inc-0001437749-26-040048) |
 | Coaster Media Inc. | — | $120,000 | NY | Other | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2102952/000210295226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/coaster-media-inc-0002102952-26-000001) |
 | Observity, Inc. | — | $100,000 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/observity-inc-0002169526-26-000001) |
@@ -122,15 +126,19 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| BestPractice Holdings, Inc. | D/A | 2026-12-22 | `0002079193` | [Index](https://www.sec.gov/Archives/edgar/data/2079193/000207919326000005/0002079193-26-000005-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2079193/000207919326000005/primary_doc.xml) |
-| Mobility Tech Solutions Holdings, LLC | D | 2026-12-22 | `0002166179` | [Index](https://www.sec.gov/Archives/edgar/data/2166179/000216617926000001/0002166179-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2166179/000216617926000001/primary_doc.xml) |
-| Blobit, Inc. | D | 2026-12-22 | `0002171678` | [Index](https://www.sec.gov/Archives/edgar/data/2171678/000217167826000001/0002171678-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171678/000217167826000001/primary_doc.xml) |
-| CCCP40 LLC | D | 2026-12-22 | `0002167520` | [Index](https://www.sec.gov/Archives/edgar/data/2167520/000216752026000001/0002167520-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167520/000216752026000001/primary_doc.xml) |
-| BFC CCT NC HOLDINGS LLC | D | 2026-12-22 | `0002171017` | [Index](https://www.sec.gov/Archives/edgar/data/2171017/000208061226000079/0002080612-26-000079-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171017/000208061226000079/primary_doc.xml) |
-| MPC IN 2026 LIHTC ICF, LLC | D | 2026-12-22 | `0002169400` | [Index](https://www.sec.gov/Archives/edgar/data/2169400/000090883426000629/0000908834-26-000629-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2169400/000090883426000629/primary_doc.xml) |
-| Wealth Building Technologies, Inc. | D | 2026-12-22 | `0002126993` | [Index](https://www.sec.gov/Archives/edgar/data/2126993/000212699326000003/0002126993-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2126993/000212699326000003/primary_doc.xml) |
-| Sycamore Studios, LLC | D/A | 2026-12-22 | `0002080829` | [Index](https://www.sec.gov/Archives/edgar/data/2080829/000106299326006658/0001062993-26-006658-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2080829/000106299326006658/primary_doc.xml) |
-| REEFWORKS LLC | D/A | 2026-12-22 | `0001901423` | [Index](https://www.sec.gov/Archives/edgar/data/1901423/000190142326000006/0001901423-26-000006-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1901423/000190142326000006/primary_doc.xml) |
+| Tribexa Inc. | D | 2026-12-23 | `0001932687` | [Index](https://www.sec.gov/Archives/edgar/data/1932687/000193268726000007/0001932687-26-000007-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1932687/000193268726000007/primary_doc.xml) |
+| NZE, LLC | D | 2026-12-23 | `0002171369` | [Index](https://www.sec.gov/Archives/edgar/data/2171369/000217136926000001/0002171369-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171369/000217136926000001/primary_doc.xml) |
+| OC Xcimer B Partners, LLC | D | 2026-12-23 | `0002170210` | [Index](https://www.sec.gov/Archives/edgar/data/2170210/000091406226000064/0000914062-26-000064-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170210/000091406226000064/primary_doc.xml) |
+| Go Vitalize Inc. | D | 2026-12-23 | `0002171993` | [Index](https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/0002171993-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/primary_doc.xml) |
+| Bauplan, Inc. | D/A | 2026-12-23 | `0001961751` | [Index](https://www.sec.gov/Archives/edgar/data/1961751/000149315226058212/0001493152-26-058212-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1961751/000149315226058212/primary_doc.xml) |
+| Henosis Technologies LLC | D | 2026-12-23 | `0002172039` | [Index](https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/0002172039-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/primary_doc.xml) |
+| Cohen & Steers Income Opportunities REIT, Inc. | D/A | 2026-12-23 | `0001939433` | [Index](https://www.sec.gov/Archives/edgar/data/1939433/000193943326000203/0001939433-26-000203-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1939433/000193943326000203/primary_doc.xml) |
+| Imagen Wilmot Support Services, LLC | D | 2026-12-23 | `0002171751` | [Index](https://www.sec.gov/Archives/edgar/data/2171751/000217175126000001/0002171751-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171751/000217175126000001/primary_doc.xml) |
+| IMAGEN DENTAL PARTNERS, LLC | D | 2026-12-23 | `0001819319` | [Index](https://www.sec.gov/Archives/edgar/data/1819319/000217175126000001/0002171751-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1819319/000217175126000001/primary_doc.xml) |
+| 1881 Primary Bridge, LLC | D | 2026-12-23 | `0002171076` | [Index](https://www.sec.gov/Archives/edgar/data/2171076/000091406226000063/0000914062-26-000063-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171076/000091406226000063/primary_doc.xml) |
+| NP Northland Investors LLC | D | 2026-12-23 | `0002170408` | [Index](https://www.sec.gov/Archives/edgar/data/2170408/000217040826000001/0002170408-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170408/000217040826000001/primary_doc.xml) |
+| Banner Etiwan Investor, LLC | D | 2026-12-23 | `0002171696` | [Index](https://www.sec.gov/Archives/edgar/data/2171696/000217169626000001/0002171696-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171696/000217169626000001/primary_doc.xml) |
+| VectLoad Inc. | D | 2026-12-23 | `0002170185` | [Index](https://www.sec.gov/Archives/edgar/data/2170185/000217018526000001/0002170185-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170185/000217018526000001/primary_doc.xml) |
 
 ## Tools & API
 
