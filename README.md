@@ -2,9 +2,9 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-26`
-- **Verified Operating Startups Tracked:** **110**
-- **Files:** [`data/2026-12-26.json`](./data/2026-12-26.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-29`
+- **Verified Operating Startups Tracked:** **113**
+- **Files:** [`data/2026-12-29.json`](./data/2026-12-29.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
@@ -15,9 +15,11 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | BrightAI Corp | [bright.ai](https://bright.ai) | $85,351,242 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2031706/000203170626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/brightai-corp-0002031706-26-000001) |
 | Parnassus Labs, Inc. | — | $79,999,730 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2071743/000207174326000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/parnassus-labs-inc-0002071743-26-000002) |
 | Tutor Intelligence, Inc. | — | $78,999,949 | MA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/tutor-intelligence-inc-0001893758-26-000002) |
+| Xage Security, Inc. | — | $64,991,844 | CA | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1749043/000174904326000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/xage-security-inc-0001749043-26-000004) |
 | Monarch Quantum, Inc. | — | $60,000,000 | CA | Manufacturing | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2106994/000210699426000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/monarch-quantum-inc-0002106994-26-000004) |
 | Cohen & Steers Income Opportunities REIT, Inc. | — | $50,719,355 | NY | REITS and Finance | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1939433/000193943326000203/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/cohen-steers-income-opportunities-reit-inc-0001939433-26-000203) |
 | Obsidian Sensors, Inc. | — | $41,266,720 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1737271/000173727126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/obsidian-sensors-inc-0001737271-26-000001) |
+| Substrate Biotechnologies Inc. | — | $38,414,214 | X0 | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/substrate-biotechnologies-inc-0002172205-26-000001) |
 | Phantom Space Corp | — | $32,405,992 | AZ | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1824296/000182429626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/phantom-space-corp-0001824296-26-000001) |
 | MemVerge, Inc. | — | $30,499,999 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168575/000216857526000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/memverge-inc-0002168575-26-000001) |
 | Beacon Photonics Inc. | — | $22,368,565 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/beacon-photonics-inc-0002164417-26-000001) |
@@ -94,6 +96,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Coaster Media Inc. | — | $120,000 | NY | Other | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2102952/000210295226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/coaster-media-inc-0002102952-26-000001) |
 | Observity, Inc. | — | $100,000 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/observity-inc-0002169526-26-000001) |
 | OmniBus, Inc. | — | $80,000 | MS | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2171187/000217118726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/omnibus-inc-0002171187-26-000001) |
+| FMG Records, Inc. | — | $75,000 | CA | Business Services | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2100793/000210079326000005/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/fmg-records-inc-0002100793-26-000005) |
 | CLUBHOUSE CTV, INC. | — | $75,000 | NC | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2163764/000216376426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/clubhouse-ctv-inc-0002163764-26-000001) |
 | Apateu, Inc. | — | $63,900 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169294/000216929426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/apateu-inc-0002169294-26-000001) |
 | Isle Worlds, Inc. | — | $50,000 | MA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168602/000216860226000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/isle-worlds-inc-0002168602-26-000002) |
@@ -126,19 +129,14 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| Tribexa Inc. | D | 2026-12-23 | `0001932687` | [Index](https://www.sec.gov/Archives/edgar/data/1932687/000193268726000007/0001932687-26-000007-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1932687/000193268726000007/primary_doc.xml) |
-| NZE, LLC | D | 2026-12-23 | `0002171369` | [Index](https://www.sec.gov/Archives/edgar/data/2171369/000217136926000001/0002171369-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171369/000217136926000001/primary_doc.xml) |
-| OC Xcimer B Partners, LLC | D | 2026-12-23 | `0002170210` | [Index](https://www.sec.gov/Archives/edgar/data/2170210/000091406226000064/0000914062-26-000064-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170210/000091406226000064/primary_doc.xml) |
-| Go Vitalize Inc. | D | 2026-12-23 | `0002171993` | [Index](https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/0002171993-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/primary_doc.xml) |
-| Bauplan, Inc. | D/A | 2026-12-23 | `0001961751` | [Index](https://www.sec.gov/Archives/edgar/data/1961751/000149315226058212/0001493152-26-058212-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1961751/000149315226058212/primary_doc.xml) |
-| Henosis Technologies LLC | D | 2026-12-23 | `0002172039` | [Index](https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/0002172039-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/primary_doc.xml) |
-| Cohen & Steers Income Opportunities REIT, Inc. | D/A | 2026-12-23 | `0001939433` | [Index](https://www.sec.gov/Archives/edgar/data/1939433/000193943326000203/0001939433-26-000203-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1939433/000193943326000203/primary_doc.xml) |
-| Imagen Wilmot Support Services, LLC | D | 2026-12-23 | `0002171751` | [Index](https://www.sec.gov/Archives/edgar/data/2171751/000217175126000001/0002171751-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171751/000217175126000001/primary_doc.xml) |
-| IMAGEN DENTAL PARTNERS, LLC | D | 2026-12-23 | `0001819319` | [Index](https://www.sec.gov/Archives/edgar/data/1819319/000217175126000001/0002171751-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1819319/000217175126000001/primary_doc.xml) |
-| 1881 Primary Bridge, LLC | D | 2026-12-23 | `0002171076` | [Index](https://www.sec.gov/Archives/edgar/data/2171076/000091406226000063/0000914062-26-000063-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171076/000091406226000063/primary_doc.xml) |
-| NP Northland Investors LLC | D | 2026-12-23 | `0002170408` | [Index](https://www.sec.gov/Archives/edgar/data/2170408/000217040826000001/0002170408-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170408/000217040826000001/primary_doc.xml) |
-| Banner Etiwan Investor, LLC | D | 2026-12-23 | `0002171696` | [Index](https://www.sec.gov/Archives/edgar/data/2171696/000217169626000001/0002171696-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171696/000217169626000001/primary_doc.xml) |
-| VectLoad Inc. | D | 2026-12-23 | `0002170185` | [Index](https://www.sec.gov/Archives/edgar/data/2170185/000217018526000001/0002170185-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170185/000217018526000001/primary_doc.xml) |
+| IH Myrtle Beach Hospitality, LLC | D | 2026-12-28 | `0002171972` | [Index](https://www.sec.gov/Archives/edgar/data/2171972/000217197226000003/0002171972-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171972/000217197226000003/primary_doc.xml) |
+| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000005/0002172037-26-000005-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000005/primary_doc.xml) |
+| PFDSELECT MEDICAL RECEIVABLES 1025, LLC | D | 2026-12-28 | `0002160326` | [Index](https://www.sec.gov/Archives/edgar/data/2160326/000216032626000001/0002160326-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2160326/000216032626000001/primary_doc.xml) |
+| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000004/0002172037-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000004/primary_doc.xml) |
+| Xage Security, Inc. | D | 2026-12-28 | `0001749043` | [Index](https://www.sec.gov/Archives/edgar/data/1749043/000174904326000004/0001749043-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1749043/000174904326000004/primary_doc.xml) |
+| FMG Records, Inc. | D | 2026-12-28 | `0002100793` | [Index](https://www.sec.gov/Archives/edgar/data/2100793/000210079326000005/0002100793-26-000005-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2100793/000210079326000005/primary_doc.xml) |
+| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000003/0002172037-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000003/primary_doc.xml) |
+| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000002/0002172037-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000002/primary_doc.xml) |
 
 ## Tools & API
 
