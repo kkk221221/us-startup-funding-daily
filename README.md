@@ -2,9 +2,9 @@
 
 Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/A)** startup funding rounds, classified to true operating startups (excluding pooled investment funds, structured finance vehicles, and real estate holding LLCs).
 
-- **Latest Snapshot Date:** `2026-12-29`
-- **Verified Operating Startups Tracked:** **113**
-- **Files:** [`data/2026-12-29.json`](./data/2026-12-29.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
+- **Latest Snapshot Date:** `2026-12-30`
+- **Verified Operating Startups Tracked:** **118**
+- **Files:** [`data/2026-12-30.json`](./data/2026-12-30.json) · [`data/latest-operating-filings.csv`](./data/latest-operating-filings.csv)
 - **Automated Schedule:** Updated Monday–Friday at 22:15 UTC via GitHub Actions ([`daily-sync.yml`](./.github/workflows/daily-sync.yml))
 
 ## Enriched Operating Startup Filings
@@ -48,6 +48,8 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Arena Analytics Inc. | — | $3,950,000 | MD | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1628802/000162880226000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/arena-analytics-inc-0001628802-26-000004) |
 | Kaliber Labs Inc. | [kaliber.ai](https://kaliber.ai) | $3,609,344 | CA | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2120054/000212005426000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/kaliber-labs-inc-0002120054-26-000004) |
 | Reprise Biomedical, Inc. | — | $3,215,000 | MN | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1782236/000178223626000006/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/reprise-biomedical-inc-0001782236-26-000006) |
+| Roundtable Entertainment Holdings, Inc. | — | $2,964,500 | CA | Other | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1898407/000189840726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/roundtable-entertainment-holdings-inc-0001898407-26-000001) |
+| Corfigo, Inc. | — | $2,626,796 | NJ | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1702709/000143774926040837/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/corfigo-inc-0001437749-26-040837) |
 | Freckle.io, Inc. | — | $2,473,400 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1973111/000197311126000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/freckle-io-inc-0001973111-26-000004) |
 | Pansynapse Labs, Inc. | — | $2,450,000 | MT | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2150869/000215086926000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/pansynapse-labs-inc-0002150869-26-000001) |
 | Lineage Cell Therapeutics, Inc. | — | $2,140,260 | CA | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/876343/000119312526480345/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/lineage-cell-therapeutics-inc-0001193125-26-480345) |
@@ -82,6 +84,7 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | AgnitioAI Technologies, Inc. | — | $350,000 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167001/000216700126000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/agnitioai-technologies-inc-0002167001-26-000001) |
 | Go Vitalize Inc. | — | $300,000 | NY | Other Health Care | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/go-vitalize-inc-0002171993-26-000001) |
 | Intersect Agriculture, Inc. | — | $274,262 | OH | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/1969553/000196955326000006/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/intersect-agriculture-inc-0001969553-26-000006) |
+| Green Data Center Real Estate Inc. | — | $250,000 | A6 | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2140404/000214040426000009/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/green-data-center-real-estate-inc-0002140404-26-000009) |
 | BestPractice Holdings, Inc. | — | $250,000 | AL | Other Health Care | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2079193/000207919326000005/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/bestpractice-holdings-inc-0002079193-26-000005) |
 | Renoverse AI, Corp | — | $250,000 | SC | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168283/000216828326000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/renoverse-ai-corp-0002168283-26-000001) |
 | GrittGene Therapeutics Inc. | — | $250,000 | CA | Biotechnology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2167176/000216717626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/grittgene-therapeutics-inc-0002167176-26-000001) |
@@ -94,11 +97,13 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 | Henosis Technologies LLC | — | $175,000 | TX | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/henosis-technologies-llc-0002172039-26-000001) |
 | BIOLARGO, INC. | — | $150,000 | CA | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/880242/000143774926040048/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/biolargo-inc-0001437749-26-040048) |
 | Coaster Media Inc. | — | $120,000 | NY | Other | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2102952/000210295226000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/coaster-media-inc-0002102952-26-000001) |
+| Tigerian Corp | — | $100,000 | CT | Other Technology | D/A | [SEC XML](https://www.sec.gov/Archives/edgar/data/2103132/000210313226000004/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/tigerian-corp-0002103132-26-000004) |
 | Observity, Inc. | — | $100,000 | VA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/observity-inc-0002169526-26-000001) |
 | OmniBus, Inc. | — | $80,000 | MS | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2171187/000217118726000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/omnibus-inc-0002171187-26-000001) |
 | FMG Records, Inc. | — | $75,000 | CA | Business Services | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2100793/000210079326000005/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/fmg-records-inc-0002100793-26-000005) |
 | CLUBHOUSE CTV, INC. | — | $75,000 | NC | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2163764/000216376426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/clubhouse-ctv-inc-0002163764-26-000001) |
 | Apateu, Inc. | — | $63,900 | CA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2169294/000216929426000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/apateu-inc-0002169294-26-000001) |
+| BEASE INC. | — | $56,000 | TX | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2171430/000217143026000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/bease-inc-0002171430-26-000001) |
 | Isle Worlds, Inc. | — | $50,000 | MA | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2168602/000216860226000002/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/isle-worlds-inc-0002168602-26-000002) |
 | Casa Group Holdings, Inc. | — | $50,000 | ME | Other Technology | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/1969018/000196901826000001/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/casa-group-holdings-inc-0001969018-26-000001) |
 | UMEP Corp. | — | $50,000 | MN | Other | D | [SEC XML](https://www.sec.gov/Archives/edgar/data/2094628/000209462826000005/primary_doc.xml) | [Dossier](https://formdpulse.formdpulse.workers.dev/filing/umep-corp-0002094628-26-000005) |
@@ -129,14 +134,13 @@ Automated daily open dataset of newly filed **U.S. SEC Regulation D (Form D / D/
 
 | Issuer Name | Form | Filed | CIK | SEC Index | Primary XML |
 | --- | --- | --- | --- | --- | --- |
-| IH Myrtle Beach Hospitality, LLC | D | 2026-12-28 | `0002171972` | [Index](https://www.sec.gov/Archives/edgar/data/2171972/000217197226000003/0002171972-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171972/000217197226000003/primary_doc.xml) |
-| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000005/0002172037-26-000005-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000005/primary_doc.xml) |
-| PFDSELECT MEDICAL RECEIVABLES 1025, LLC | D | 2026-12-28 | `0002160326` | [Index](https://www.sec.gov/Archives/edgar/data/2160326/000216032626000001/0002160326-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2160326/000216032626000001/primary_doc.xml) |
-| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000004/0002172037-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000004/primary_doc.xml) |
-| Xage Security, Inc. | D | 2026-12-28 | `0001749043` | [Index](https://www.sec.gov/Archives/edgar/data/1749043/000174904326000004/0001749043-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1749043/000174904326000004/primary_doc.xml) |
-| FMG Records, Inc. | D | 2026-12-28 | `0002100793` | [Index](https://www.sec.gov/Archives/edgar/data/2100793/000210079326000005/0002100793-26-000005-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2100793/000210079326000005/primary_doc.xml) |
-| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000003/0002172037-26-000003-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000003/primary_doc.xml) |
-| Clear Vision Holding LLC 1 | D | 2026-12-28 | `0002172037` | [Index](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000002/0002172037-26-000002-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000002/primary_doc.xml) |
+| Asymmetria Investors IV, LLC - Pinedge (PS) | D | 2026-12-29 | `0002167507` | [Index](https://www.sec.gov/Archives/edgar/data/2167507/000216750726000001/0002167507-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2167507/000216750726000001/primary_doc.xml) |
+| Golub Capital Private Income Fund S | D/A | 2026-12-29 | `0002082557` | [Index](https://www.sec.gov/Archives/edgar/data/2082557/000208255726000086/0002082557-26-000086-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2082557/000208255726000086/primary_doc.xml) |
+| Dedicated Madison Preferred Equity, LP | D | 2026-12-29 | `0002170969` | [Index](https://www.sec.gov/Archives/edgar/data/2170969/000217096926000001/0002170969-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2170969/000217096926000001/primary_doc.xml) |
+| Golub Capital Private Income Fund I | D/A | 2026-12-29 | `0002082559` | [Index](https://www.sec.gov/Archives/edgar/data/2082559/000208255926000111/0002082559-26-000111-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2082559/000208255926000111/primary_doc.xml) |
+| BEASE INC. | D | 2026-12-29 | `0002171430` | [Index](https://www.sec.gov/Archives/edgar/data/2171430/000217143026000001/0002171430-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2171430/000217143026000001/primary_doc.xml) |
+| Tigerian Corp | D/A | 2026-12-29 | `0002103132` | [Index](https://www.sec.gov/Archives/edgar/data/2103132/000210313226000004/0002103132-26-000004-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/2103132/000210313226000004/primary_doc.xml) |
+| Roundtable Entertainment Holdings, Inc. | D/A | 2026-12-29 | `0001898407` | [Index](https://www.sec.gov/Archives/edgar/data/1898407/000189840726000001/0001898407-26-000001-index.htm) | [XML](https://www.sec.gov/Archives/edgar/data/1898407/000189840726000001/primary_doc.xml) |
 
 ## Tools & API
 
